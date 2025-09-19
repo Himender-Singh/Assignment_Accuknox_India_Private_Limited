@@ -44,6 +44,9 @@ This project is a dynamic dashboard system built as part of an assignment for Ac
 
 ---
 
+## Video Link
+- https://drive.google.com/file/d/1EJkmmnWiW4ZnJR6X7j22WwiM1h_4Tgit/view?usp=drive_link
+
 ## Technologies Used
 
 - **Frontend Framework:** React + Tailwind CSS
