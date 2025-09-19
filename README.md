@@ -1,12 +1,93 @@
-# React + Vite
+# Dynamic Dashboard & Widget Management
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a dynamic dashboard system built as part of an assignment for Accuknox India Private Limited. It allows users to manage widgets across multiple categories dynamically using a JSON-based configuration. Users can add, remove, and search for widgets easily.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Assignment Requirements Implemented
 
-## Expanding the ESLint configuration
+1. **Dynamic Dashboard Configuration**
+   - The dashboard structure is based on JSON.
+   - JSON contains multiple categories, each with its own list of widgets.
+   - Example JSON:
+     ```json
+     {
+       "categories": [
+         {
+           "name": "CSPM Executive Dashboard",
+           "widgets": [
+             { "name": "Widget 1", "text": "Random text 1" },
+             { "name": "Widget 2", "text": "Random text 2" }
+           ]
+         },
+         {
+           "name": "Sales Dashboard",
+           "widgets": [
+             { "name": "Widget A", "text": "Random text A" }
+           ]
+         }
+       ]
+     }
+     ```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+2. **Add & Remove Widgets**
+   - Users can dynamically add a widget to any category.
+   - Widgets can be removed either by clicking the cross icon or by unchecking them from the category list.
+   - Each widget contains a **name** and **text**.
+
+3. **Search Functionality**
+   - Users can search all widgets across categories via a search bar.
+
+4. **Dynamic Categories**
+   - Users can create multiple categories.
+   - Widgets are associated with categories for better organization.
+
+---
+
+## Technologies Used
+
+- **Frontend Framework:** React + Tailwind CSS
+- **State Management:** Redux (or local state management)
+- **JSON:** Used for storing categories and widgets dynamically
+- **UI Components:** Custom React components, styled with Tailwind
+
+---
+
+## Project Structure
+dynamic-dashboard/
+│── public/
+│── src/
+│   │── app/
+│   │   └── store.js
+│   │── features/
+│   │   └── dashboardSlice.js
+│   │── components/
+│   │   ├── Dashboard.jsx
+│   │   └── AddCategoryForm.jsx
+│   │   └── WidgetForm.jsx
+│   │   └── WidgetList.jsx
+│   │── App.js
+│   │── index.js
+│── package.json
+
+Usage Instructions
+
+Open the dashboard in your browser.
+
+Click +Add Widget to add a new widget to a selected category.
+
+Enter the Widget Name and Widget Text.
+
+To remove a widget, click the cross icon on the widget.
+
+Use the search bar to find widgets by name across all categories.
+
+Manage categories in the Add Category section.
+
+Notes
+
+Widget content uses random text for demonstration purposes.
+
+All state changes (adding/removing widgets) are handled locally.
+
+The project demonstrates dynamic UI building with JSON and state management.
